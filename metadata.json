@@ -1,0 +1,5 @@
+{
+  "name": "Smart Healthcare: AI Image Analysis",
+  "description": "An AI-powered tool to analyze X-ray and MRI scans for potential medical conditions like pneumonia, cancer, or brain tumors. This application is for informational purposes only and is not a substitute for professional medical advice.",
+  "requestFramePermissions": []
+}
